@@ -6,7 +6,7 @@
 
 A deal finder for Black Friday 2026: **40 real deals at 13 stores in 18 categories**, each with a product, a store, a store link, a sale price, a usual price, a discount, a check time and a source — and an honest "is it really a deal" verdict with the evidence.
 
-Every price was read on Friday 27 November 2026, 13:45 WIB, from the named store's own Black Friday release or a deals source that names the store (Slickdeals, Dealboja, 9to5Toys, New York Post, USA Today, Topsave, PhillyVoice, BeeBulletin). Nothing on the board is invented.
+Every price was read on Friday 27 November 2026, 13:25 WIB, from the named store's own Black Friday release or a deals source that names the store (Slickdeals, Dealboja, 9to5Toys, New York Post, USA Today, Topsave, PhillyVoice, BeeBulletin). Nothing on the board is invented.
 
 ## What it does
 

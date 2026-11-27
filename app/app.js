@@ -70,7 +70,7 @@ function toolbarHtml() {
 function listHtml() {
   const filtered = applyFilters(deals);
   const strong = deals.filter((d) => d.verdict === "strong").length;
-  const stats = `<div class="statsbar"><p><strong>${deals.length} deals</strong> · ${STORES.length} stores · ${CATEGORIES.length} categories · <strong>${strong} strong prices</strong> · all checked today, 27 Nov 2026, 13:45 WIB</p></div>`;
+  const stats = `<div class="statsbar"><p><strong>${deals.length} deals</strong> · ${STORES.length} stores · ${CATEGORIES.length} categories · <strong>${strong} strong prices</strong> · all checked today, 27 Nov 2026, 13:25 WIB</p></div>`;
   const count = `<p class="countline">Showing ${filtered.length} of ${deals.length} deals — sorted: ${SORTS[state.sort].label.toLowerCase()}.</p>`;
   if (filtered.length === 0) {
     return `${toolbarHtml()}${stats}<div class="empty"><b>No deals match.</b> Try a different search or clear a filter — the board has ${deals.length} deals across ${CATEGORIES.length} categories.</div>`;

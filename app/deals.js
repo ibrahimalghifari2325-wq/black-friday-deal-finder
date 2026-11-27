@@ -2,7 +2,7 @@
 // 27 November 2026 (Black Friday itself) from a store's own Black Friday
 // release or a deals source that names the store — never invented, never
 // copied from another entry. "checked" is when the builder read the price
-// (06:45 UTC = 13:45 WIB, 27 Nov 2026); "source" says where it was read and,
+// (06:25 UTC = 13:25 WIB, 27 Nov 2026); "source" says where it was read and,
 // where the source itself checked earlier, when.
 //
 // verdict is the "is it really a deal" signal:
@@ -15,7 +15,7 @@
 // "compare" names the same product at another store we checked, so the
 // finder can show the cheaper place to buy it.
 
-export const CHECKED = "2026-11-27T06:45:00Z"; // 13:45 WIB, 27 Nov 2026
+export const CHECKED = "2026-11-27T06:25:00Z"; // 13:25 WIB, 27 Nov 2026
 
 export const deals = [
   {

@@ -46,7 +46,7 @@ export function cardHtml(d) {
     ${priceBlock(d)}
     ${verdictBox(d)}
     ${compareLine(d)}
-    <p class="source">Checked 27 Nov 2026, 13:45 WIB · Source: ${esc(d.source)}</p>
+    <p class="source">Checked 27 Nov 2026, 13:25 WIB · Source: ${esc(d.source)}</p>
     <div class="actions">
       <a class="btn" href="${esc(d.url)}" target="_blank" rel="noopener">View at ${esc(d.store)} ↗</a>
       <a class="details-link" href="#/deal/${d.id}">Details</a>

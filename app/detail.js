@@ -36,7 +36,7 @@ export function renderDetail(id) {
       <p><b>Store</b> ${esc(d.store)}</p>
       <p><b>Category</b> ${esc(d.category)}</p>
       <p><b>Sale price</b> ${fmt(d.price)} &nbsp;·&nbsp; <b>Usual price</b> ${fmt(d.was)} &nbsp;·&nbsp; <b>Discount</b> −${discountPct(d)}% &nbsp;·&nbsp; <b>You save</b> ${fmt(savings(d))}</p>
-      <p><b>Checked</b> 27 Nov 2026, 13:45 WIB (06:45 UTC)</p>
+      <p><b>Checked</b> 27 Nov 2026, 13:25 WIB (06:25 UTC)</p>
       <p><b>Source</b> ${esc(d.source)}</p>
     </div>
     ${compareTable}
@@ -82,7 +82,7 @@ export function renderHowPage() {
     <div class="verdict ${key}"><b>${v.label}</b>${v.hint}</div>`).join("");
   return `<div class="page">
     <h1>How we check</h1>
-    <p><b>Today is Black Friday, 27 November 2026.</b> Every deal on this board was read today, 27 Nov 2026, 13:45 WIB (06:45 UTC), from the named store's own Black Friday release or from a deals source that names the store — Slickdeals, Dealboja, 9to5Toys, the New York Post, USA Today, Topsave, PhillyVoice and BeeBulletin. Each deal card shows where its price was read.</p>
+    <p><b>Today is Black Friday, 27 November 2026.</b> Every deal on this board was read today, 27 Nov 2026, 13:25 WIB (06:25 UTC), from the named store's own Black Friday release or from a deals source that names the store — Slickdeals, Dealboja, 9to5Toys, the New York Post, USA Today, Topsave, PhillyVoice and BeeBulletin. Each deal card shows where its price was read.</p>
     <p><b>We never invent a product, a store, a price or a link.</b> If a price had no named store or no usual price to compare against, it did not make the board. Prices move fast on Black Friday, so check the store link before you buy.</p>
     <p><b>Every deal carries a verdict</b> — the "is it really a deal" signal:</p>
     <div class="legend">${legend}</div>
